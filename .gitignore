@@ -1,0 +1,10 @@
+dados/
+saidas/
+documentos/
+manuscrito/
+LEIAME.md
+*.rds
+*.zip
+.Rhistory
+.RData
+.Rproj.user/
